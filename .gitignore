@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Môi trường ảo
+venv/
+.venv/
+env/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
